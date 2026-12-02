@@ -1,0 +1,2 @@
+31c6b579932ac1246dc3f6fbc278b37f72165499f8e863214b8b1c8eebcf8e30  VPN-Pulse-Windows-v2.7-portable.zip
+99324be8899b525699ffd33fbe59b6cfbc5585a2aa3b92dda390256ab486b9b6  VPN-Pulse-Windows-v2.7.exe
