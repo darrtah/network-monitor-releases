@@ -1,0 +1,14 @@
+VPN Pulse Windows 2.8 Beta — manual card dimensions
+
+Source commit (private): f4231d7f096e6dba930cdf1a51ca9b0721341ee2
+GitHub self-hosted Windows CI: https://github.com/darrtah/vpn-pulse-windows/actions/runs/46876265169
+
+ZIP SHA-256: da196d51c8c9116ccd39d3d05ae2c48fc19c8ded25a1528b1867b5b3ec678f46
+EXE SHA-256: ae4545711eaf7c2db73907e7c2901abe2b20133cc7fffaef3c092fbb3e427897
+
+Regular cards: separately adjustable width and height.
+Auto (five tunnels): separately adjustable width and height.
+Menu: Размеры карточек…
+
+Beta only. Stable latest.txt is deliberately unchanged until tested on Windows.
+No VPN account information or server secrets are included.
