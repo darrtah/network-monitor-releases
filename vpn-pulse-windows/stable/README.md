@@ -1,18 +1,18 @@
-# VPN Pulse Windows — stable update packages
+# VPN Pulse Windows — Stable packages
 
-## v2.8 — ручные размеры карточек
+## v2.9 — подписи и общие счётчики HAProxy
 
-- Пакет: `VPN-Pulse-Windows-v2.8-portable.zip`
-- SHA-256 ZIP: `da196d51c8c9116ccd39d3d05ae2c48fc19c8ded25a1528b1867b5b3ec678f46`
-- SHA-256 EXE: `ae4545711eaf7c2db73907e7c2901abe2b20133cc7fffaef3c092fbb3e427897`
-- Windows self-hosted CI: `46876265169`, SUCCESS
-- Private source SHA: `f4231d7f096e6dba930cdf1a51ca9b0721341ee2`.
-- Возможность отдельно менять ширину и высоту Auto и обычных профилей.
-- Сохранены три вида индикаторов, пять каналов A–E и счётчики подключений.
-- Политика выпуска: единственный основной канал Stable; проверки интерфейса выполняет владелец на Windows.
-- Реальный запуск интерфейса и обновление с перезапуском не подтверждены этим CI.
+- Пакет: `VPN-Pulse-Windows-v2.9-portable.zip`
+- SHA-256 ZIP: `f306004dd09cb155ba76247b7341fb5f24e16ed4062c0731368f1cef5a591b18`
+- SHA-256 EXE: `22342181274492031352868319f64a1768a16dd764161e7bfe50dcdd7af1a17c`
+- Git blob SHA-1: `c84de094eb9db68a08b4deb70115b80a79691226`
+- Private source commit: `ed2551240b7b1876a87e8a431616d62c1ddaee81`
+- Windows self-hosted CI: `46880997691`, SUCCESS
+- Separate title/ping font sizes (7–20) saved to `floating.json`.
+- Auto A–E counts are **global HAProxy `scur` for all connected clients**, not per-account values.
+- Each profile's HTTPS latency remains separately measured through Xray SOCKS5.
+- User tests actual Windows GUI and in-app update after publication.
 
-## Предыдущие версии
-v2.7, v2.6 и v2.5 остаются в каталоге для восстановления.
+Earlier versioned packages remain available for rollback.
 
-Не публикуйте конфигурации VPN, ключи, пароли и журналы в этом репозитории.
+This public repository contains only release ZIPs and metadata. No private code, VPN profiles, keys or logs.
