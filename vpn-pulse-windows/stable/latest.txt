@@ -1,0 +1,3 @@
+build=25
+url=https://darrtah.github.io/network-monitor-releases/vpn-pulse-windows/stable/VPN-Pulse-Windows-v2.5-portable.zip
+sha256=eb7176a20bd98a3b67f3bcdbf76874bcbf4419a8810520c50b7a63f4c24db5ef
