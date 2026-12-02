@@ -1,5 +1,16 @@
 # VPN Pulse Windows — versioned update packages
 
+## v2.7 — unified equal-sized cards, user test release
+
+- Binary ZIP: `VPN-Pulse-Windows-v2.7-portable.zip`
+- SHA-256 ZIP: `31c6b579932ac1246dc3f6fbc278b37f72165499f8e863214b8b1c8eebcf8e30`
+- SHA-256 EXE: `99324be8899b525699ffd33fbe59b6cfbc5585a2aa3b92dda390256ab486b9b6`
+- Private source SHA: `a41fdb721aec9191703cc577e28d1c67d21e2515` (current main adds docs only)
+- Windows self-hosted CI: run `46872483908`, SUCCESS
+- Equal profile cards in circles, rectangles or compact stack modes. Auto still shows A–E and connection counts.
+- **Promoted for the device owner's in-place GUI/update test.** Real GUI appearance, menu click, update restart and persistence are not yet independently verified.
+- Keep an old EXE backup for rollback.
+
 ## v2.6 — Auto display switch (candidate for Windows GUI validation)
 
 - Binary ZIP: `VPN-Pulse-Windows-v2.6-portable.zip`
@@ -21,3 +32,4 @@ This public folder contains only versioned binary packages and limited metadata.
 Never publish source code, actual VPN profiles, secrets, or logs.
 
 Rollback: restore the saved v2.5 executable or repoint the update feed to the v2.5 checksum.
+
