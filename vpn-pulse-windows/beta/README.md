@@ -1,20 +1,17 @@
-# VPN Pulse Windows — Beta test builds
+# VPN Pulse Windows — Beta builds
 
-This directory contains **test-only** release candidates for VPN Pulse Windows.
+This folder hosts **VPN Pulse Windows** test candidates only. Source code is private in `darrtah/vpn-pulse-windows`.
 
-- Source repository: private `darrtah/vpn-pulse-windows`.
-- Source revision: `7726b790b573e5e41c72b66a9a9e40678471b680`.
-- Package: `VPN-Pulse-Windows-v2.4-rc1-portable.zip`.
-- Package SHA-256: `9ff984a8957bb7823a3a20ca28cee28580336b829831a8de5933a6ceaf2a5b1d`.
-- Embedded EXE SHA-256: `e59a5f9aff778ffe764c4a1636255d8946a6083660704ec5f494483106ab8dd7`.
-- Built with Go 1.23.2 Linux amd64 cross-compilation to Windows amd64. Code unit tests passed.
-- Separate Windows self-hosted CI for the source revision succeeded. Its Windows-native EXE checksum is different from this cross-compiled candidate.
-- This is not a production-approved release. Windows GUI, live Happ VPN profiles, upgrade and rollback have not been tested end-to-end.
-- The package does not contain `xray.exe`. Use a trusted local copy beside the EXE.
-- Exit your installed app and back it up before trying this beta. User settings reside outside the program directory.
+## Beta 2.4 — 2026-12-02
 
-## Isolation
+- Package: `VPN-Pulse-Windows-v2.4-portable.zip`
+- Package SHA-256: `9ff984a8957bb7823a3a20ca28cee28580336b829831a8de5933a6ceaf2a5b1d`
+- Included EXE SHA-256: `e59a5f9aff778ffe764c4a1636255d8946a6083660704ec5f494483106ab8dd7`
+- Windows x64 self-hosted CI: success, [run 46852398128](https://github.com/darrtah/vpn-pulse-windows/actions/runs/46852398128).
+- Local Go tests, Windows vet and Windows cross-build passed.
+- Real Windows GUI, VPN connectivity, and in-app update/restart are not yet user-verified.
+- Run the app with your existing trusted `xray.exe` beside the EXE. The ZIP does **not** contain Xray.
+- The release is **unsigned**. Do not treat it as a stable release.
+- The Windows Pulse updater's stable feed is deliberately not published until a stable candidate is approved.
 
-The Network Monitor release feed `/updates/stable.txt` and binaries `/stable/NetworkMonitor-*` are not modified by VPN Pulse.
-
-There is intentionally **no stable feed** for VPN Pulse yet. Do not turn this beta ZIP into a stable automatic update until the source, ZIP and on-device upgrade have been verified.
+This subtree is independent from Network Monitor's `stable/` packages and `updates/stable.txt`. Do not modify those assets for VPN Pulse.
