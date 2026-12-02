@@ -1,3 +1,3 @@
-alpha=49
-url=https://darrtah.github.io/network-monitor-releases/stable/NetworkMonitor-alpha49.exe
-sha256=9abc419a23590c2eec79ed532437b209f98a2c9f4256b0378f975f731220ed9c
+alpha=50
+url=https://darrtah.github.io/network-monitor-releases/stable/NetworkMonitor-alpha50.exe
+sha256=e5b91f6d665aa6d0a36ac28ea2e16d17de10504e2c63249af4db52ad73e6fccb
