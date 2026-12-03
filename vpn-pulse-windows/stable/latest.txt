@@ -1,3 +1,3 @@
-build=29
-url=https://darrtah.github.io/network-monitor-releases/vpn-pulse-windows/stable/VPN-Pulse-Windows-v2.9-portable.zip
-sha256=f306004dd09cb155ba76247b7341fb5f24e16ed4062c0731368f1cef5a591b18
+build=30
+url=https://darrtah.github.io/network-monitor-releases/vpn-pulse-windows/stable/VPN-Pulse-Windows-v3.0-portable.zip
+sha256=4612b7750dc2354ffabb81bdcaab47bb5efdb930b389646cf1b0191e76dd1a94
